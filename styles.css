@@ -1,17 +1,36 @@
 * {
-    margin: 0;/*tirar o margin de todo site*/
+    margin: 0px;
+}
+
+:root {
+  /* Paleta de Cores (Manto de Maria) */
+  --cor-azul-profundo: #1E3A5F;
+  --cor-marrom-claro: #D9B899;
+  --cor-marrom-escuro: #3A2E2A;
+  --cor-ocre-suave: #C49E6C;
+  --cor-cinza-neutro: #8B8B8B;
+  --cor-amarelo-ouro: #FFD700;
+
+  /* Aplicações Sugeridas */
+  --cor-principal: var(--cor-azul-profundo);
+  --cor-fundo-secundario: var(--cor-marrom-claro);
+  --cor-fundo-destaque: var(--cor-marrom-escuro);
+  --cor-destaque: var(--cor-ocre-suave);
+  --cor-separador: var(--cor-cinza-neutro);
+  --cor-contraste: var(--cor-amarelo-ouro);
 }
 
 body {
-    margin: -16px 0px;
+
     font-family: sans-serif;
 }
 
 header {
     background-image: url("./images/marie_and_jesus.jpg");
-    height: 400px;
     background-size: cover;
-    border-bottom: 0px;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 50vh;
 }
 
 #main-title {
@@ -25,27 +44,38 @@ header {
     background-attachment: fixed;
     height: 40px;
     margin: 0px;
+    
 }
 
 .main-info {
-    margin-top: 180px;
-    margin-left: 20px;
+    margin: 25vh 5% 5vh 5%;
+    color: white;
 }
 
 .main-info h2 {
-    font-size: 25px;
-    color: gold;
+    font-size: 2rem;
 }
 
 .main-info p {
-    width: 65%;
-    color: gold;
+    max-width: 600px; /* limite para telas grandes */
+    text-align: justify;
 }
 
-
+main {
+    margin: 20px auto auto;
+    width: 95%;
+}
 
 section {
     box-sizing: border-box;
     background-color: gray;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: space-between;
+    gap: 40px;
+}
+
+article {
+    background-color: red;
 }
 
